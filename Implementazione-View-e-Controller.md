@@ -1,4 +1,4 @@
-# **STRUTTRA VIEW**
+# **STRUTTURA VIEW**
 
 Una classe View è composta da due attributi:
 
@@ -19,18 +19,20 @@ Una View si occupa dell'input-output e contiene in linea di massima i seguenti m
   di associare ad ogni eventuale errore un messaggio nel template (attraverso l'array $check). Ciò è possibile ricevendo
   come parametro l'oggetto _Entity_ da validare e richiamando i suoi metodi per la correttezza dei dati (del tipo _$object->validateAttribute()_ )
 
-**# STRUTTURA CONTROLLER**
+# **STRUTTURA CONTROLLER**
 
 Un Controller implementa un particolare caso d'uso, ed avrà metodi pubblici pari alle funzionalità che tale caso d'uso offre. Ogni metodo pubblico,
 a seconda del metodo utilizzato dalla richiesta HTTP del client (GET o POST) richiamerà un metodo privato differente. Con GET di norma sarà richiesta la visualizzazione di particolari dati, mentre con POST verranno caricati dati da parte dell'utente nell'applicazione.
 
+```
 static function funzionalita()
- {
+{
    (if metodo_http=='GET')
       Controller::metodo_get();
    (if metodo_http=='POST')
       Controller::metodo_post();
  }
+```
 
 _Controller::metodo_post()_ è utilizzato nelle FORM e segue di norma questo schema:
 
@@ -43,15 +45,15 @@ _Controller::metodo_post()_ è utilizzato nelle FORM e segue di norma questo sch
 
 Esistono due Controller che non seguono lo schema appena descritto:
 
-* CSession: questo Controller regola la sessione dell'utente. Presenta tre metodi:
+* **_CSession_**: questo Controller regola la sessione dell'utente. Presenta tre metodi:
 
    1. _startSession()_ Richiamato al termine dell'autenticazione o della registrazione, registra i parametri dell'utente nell'array $_SESSION.
    2. _getUserFromSession() : EUser_ Restituisce l'utente che ha una sessione attiva verso il server ed ha richiesto una pagina. Se tale utente ha effettivamente una sessione utente, verrà costruito un oggetto EListener o EMusician, altrimenti verrà ritornato un oggetto EGuest.
-   3. `destroySession()` Richiamato nel momento di logout, termina la sessione cancellandola dal server. 
+   3. _destroySession()_ Richiamato nel momento di logout, termina la sessione cancellandola dal server. 
 
 Tale Controller è chiamato all'inizio di ogni metodo, per garantire la coerenza di dati ed evitare l'accesso a contenuti non autorizzati da parte di alcune categorie di utente.
 
-* _FrontController:_ questo Controller effettua un mapping tra l'URL di tipo RESTful dell'applicazione e i Controller. Un URL dell'applicazione ha la forma:
+* **_FrontController:_** questo Controller effettua un mapping tra l'URL di tipo RESTful dell'applicazione e i Controller. Un URL dell'applicazione ha la forma:
 
 		`www.domain/controller/method/params`
 

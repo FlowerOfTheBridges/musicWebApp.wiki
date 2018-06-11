@@ -1,0 +1,50 @@
+# **GESTIONE BRANO**
+La funzionalità **Gestione Brano** definisce il modo in cui i brani sono trattati all'interno dell'applicazione. Tali brani sono caricati da un musicista, e possono essere modificati/rimossi solamente da lui (o da un moderatore, nel caso in cui contengano contenuti inappropriati). È così possibile individuare le seguenti entità:
+* **Canzone:** composta da nome, genere musicale e file audio. Contiene informazioni sulla visibilità, ovvero le categorie di utente che possono accedervi e visualizzarne il contenuto. Si può scegliere, infatti, se far visualizzare le canzoni a tutte le tipologie o solo ad alcune.
+* **Musician:** tipologia di utente che crea, visualizza, modifica e rimuove la canzone.
+* **Moderator:** tipologia di utente che visualizza, modifica e rimuove la canzone.
+* **Guest, Listener:** tipologia di utente che visualizza la canzone.
+
+## Scenario "Carica Brano":
+
+###  **Pre-requisito:**
+L'utente deve essere loggato e deve essere di tipo musicista.
+
+###  **Scenario di successo:**
+1. L'utente chiede al sistema di caricare un brano
+2. Il sistema trasmette una form all'utente.
+3. L'utente compila la form con i seguenti dati:
+	- Nome Brano.
+	- Genere Musicale.
+	- Visibilità. Può essere relativa a tutti gli utenti, ai soli utenti registrati o ai soli utenti che supportano l'utente.
+	- Locazione file .mp3 
+4. Il sistema riceve i dati e, se la loro validità è confermata, costruisce un oggetto 'Canzone' e lo salva nel database.
+
+5. L'utente riceve un messaggio di successo/insuccesso.
+
+## Scenario "Modifica Brano":
+
+### **Pre-requisito:**
+L'utente deve essere proprietario del brano o di tipo Moderatore.
+
+###  **Scenario di successo:**
+1. L'utente chiede al sistema di modificare un brano
+2. Il sistema trasmette una form all'utente.
+3. L'utente compila la form con i seguenti dati:
+	- Nome Brano.
+	- Genere Musicale.
+	- Visibilità. Oltre ai casi del precedente caso d'uso, è presente un'ulteriore opzione che nasconde il brano a tutti gli utenti
+4. Il sistema riceve i dati e, se la loro validità è confermata, costruisce un oggetto 'Canzone' e lo modifica nel database.
+
+5. L'utente riceve un messaggio di successo/insuccesso.
+
+
+## Scenario "Rimuovi Brano":
+
+### **Pre-requisito:**
+L'utente deve essere proprietario del brano o di tipo Moderatore.
+
+###  **Scenario di successo:**
+1. L'utente chiede al sistema di rimuovere un brano
+2. Il sistema chiede all'utente se vuole confermare la decisione.
+3. L'utente riceve un messaggio di avvenuta conferma dell'operazione.

@@ -4,6 +4,13 @@ La funzionalità **Gestione Brano** definisce il modo in cui i brani sono tratta
 * **Musician:** tipologia di utente che crea, visualizza, modifica e rimuove la canzone.
 * **Moderator:** tipologia di utente che visualizza, modifica e rimuove la canzone.
 * **Guest, Listener:** tipologia di utente che visualizza la canzone.
+## Implementazione Caso d'Uso
+Un brano è caratterizzato dalla Entity ESong, che è contraddistinta dai seguenti attributi:
+* _$name_ : stringa contenente il nome della canzone
+* _$genre_ : stringa contenente il genere musicale della canzone
+* _$musician_: oggetto _EMusician_ contenente l'artista della canzone. 
+* _$forall_ , _$registered_ , _$supporters_ : attributi booleani che denotano la visibilità della canzone.
+* _$mp3_ : oggetto _EMp3_ contenente informazioni sul brano.
 
 ## Scenario "Carica Brano":
 
@@ -18,9 +25,10 @@ L'utente deve essere loggato e deve essere di tipo musicista.
 	- Genere Musicale.
 	- Visibilità. Può essere relativa a tutti gli utenti, ai soli utenti registrati o ai soli utenti che supportano l'utente.
 	- Locazione file .mp3 
-4. Il sistema riceve i dati e, se la loro validità è confermata, costruisce un oggetto 'Canzone' e lo salva nel database.
-
-5. L'utente riceve un messaggio di successo/insuccesso.
+4. Il sistema riceve i dati e verifica che la richiesta dell'utente sia lecita (ovvero deve essere un Musicista).
+5. In caso affermativo il sistema costruisce un oggetto ESong a partire dai dati contenuti nell'array $_POST. Se il file è specificato, crea un oggetto EMp3 e lo associa al brano.
+6. Il sistema verifica la validità dell'oggetto ESong. Se è valido, associa come autore del brano l'utente che sta effettuando il caricamento e salva nel database sia le informazioni del brano che il file audio. 
+7. L'utente riceve un messaggio di successo/insuccesso.
 
 ## Scenario "Modifica Brano":
 
@@ -34,7 +42,7 @@ L'utente deve essere proprietario del brano o di tipo Moderatore.
 	- Nome Brano.
 	- Genere Musicale.
 	- Visibilità. Oltre ai casi del precedente caso d'uso, è presente un'ulteriore opzione che nasconde il brano a tutti gli utenti
-4. Il sistema riceve i dati e, se la loro validità è confermata, costruisce un oggetto 'Canzone' e lo modifica nel database.
+4. Il sistema riceve i dati e, se la loro validità è confermata, costruisce un oggetto ESong e lo modifica nel database.
 
 5. L'utente riceve un messaggio di successo/insuccesso.
 

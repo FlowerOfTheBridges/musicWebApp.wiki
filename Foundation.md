@@ -43,7 +43,7 @@ La funzione dal nome della classe Entity ricava il nome della corrispettiva clas
 * funzioni per l'esistenza in base a particolari specifiche e caricamento di collezioni di oggetti in base a particolari parametri. Ritornano una stringa SQL.
 
 # **PRECISAZIONE SUI PARAMETRI $className E $target**
-I parametri $className e $target non sono casuali e sono scelti in base ai seguenti criteri:
+I parametri _$className_ e _$target_ non sono casuali e sono scelti in base ai seguenti criteri:
 * _$className_ : è il nome della classe della Entity di cui utilizzare l'analoga classe Foundation. Tale stringa è ottenuta 
 * _$target_ : deve essere una costante contenuta in FTarget. La classe FTarget contiene stringhe da utilizzare come parametro per FPersistantManager affinchè, in funzionalita come load o exists, si possano specificare i tipi di query che si vogliono utilizzare per una data classe. In particolare:
     - EUser supporta: _EXISTS_NICKNAME_, _EXISTS_MAIL_, _EXISTS_USER_

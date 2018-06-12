@@ -5,13 +5,15 @@ La funzionalità **Gestione Brano** definisce il modo in cui i brani sono tratta
 * **Moderator:** tipologia di utente che visualizza, modifica e rimuove la canzone.
 * **Guest, Listener:** tipologia di utente che visualizza la canzone.
 ## Implementazione Caso d'Uso
+Dalla descrizione del paragrafo precedente è possibile individuare le classi che definiscono il problema e la relazione tra di loro.
 [[images/gestione_brano.png]]
+Un generico utente, che nel progetto sarà individuato dalla classe EUser, avrà differenti classi che erediteranno i suoi metodi e corrisponderanno ad una singola tipologia di utente. In relazione a questa funzionalità, è sufficiente che tali classi siano presenti solo concettualmente affinchè il sistema possa distinguere l'utente a seconda del tipo di istanza che rappresenta.
 Un brano è caratterizzato dalla Entity ESong, che è contraddistinta dai seguenti attributi:
 * _$name_ : stringa contenente il nome della canzone
 * _$genre_ : stringa contenente il genere musicale della canzone
 * _$musician_: oggetto _EMusician_ contenente l'artista della canzone. 
 * _$forall_ , _$registered_ , _$supporters_ : attributi booleani che denotano la visibilità della canzone.
-* _$mp3_ : oggetto _EMp3_ contenente informazioni sul brano.
+* _$mp3_ : oggetto _EMp3_ contenente informazioni sul brano. La classe _EMp3_ è contraddistinta dai byte contenuti nel file, il suo mime type e la dimensione del brano stesso. 
 
 ## Scenario "Carica Brano":
 

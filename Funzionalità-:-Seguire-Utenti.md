@@ -10,10 +10,11 @@ e conterrà i seguenti metodi:
 * _isValid()_ : verifica che l'operazione sia valida, ovvero verifica che un utente non stia seguendo se stesso.
 * _exists()_ : verifica che tale associazione sia presente o meno nel database.
 
-Le informazioni sul follow tra utenti saranno mantenute nel database in una table apposita, di nome _followers_, che avrà i seguenti attributi (entrambi **primary foreign key**):
+Le informazioni sul follow tra utenti saranno mantenute nel database in una table apposita, di nome _followers_, che avrà i seguenti attributi (entrambi **primary foreign key**)
 * id_utente
 * id_follower
 
+e che nella classe Foundation avrà solamente metodi per il salvataggio, rimozione e verifica di un'associazione tra utenti.
 Tale funzionalità incide in particolare:
 * sulla visualizzazione di un profilo utente. Nella visualizzazione di un profilo utente, infatti, sarà necessario passare come parametro al metodo _showProfile_ di _VUser_ un attributo booleano; che denota se l'utente della sessione sta seguendo l'utente del profilo richiesto.
 * sui metodi Foundation relativi all'utente. Ovvero, in FUser saranno inclusi due metodi, _loadFollowers_ e _loadFollowing_, che restituiscono stringhe contenenti query sql per il caricamento di una lista di utenti seguiti/che seguono. Tali metodi sono stati inclusi in FUser poichè queste query restituiscono un array di _EUser_.

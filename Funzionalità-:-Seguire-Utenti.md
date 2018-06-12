@@ -6,9 +6,9 @@ Una classe Entity dedicata, EFollower, metterà in relazione i due utenti da seg
 * _$user_ : istanza di EUser che indica l'utente seguito dal follower.
 * _$follower_ : istanza di EUser che indica l'utente che effettua l'operazione di following.
 
-e conterrà metodi per 
-* verificare che l'operazione sia valida, ovvero verifica che un utente non stia seguendo se stesso.
-* verificare che tale associazione sia presente o meno in persistenza.
+e conterrà i seguenti metodi: 
+* _isValid()_ : verifica che l'operazione sia valida, ovvero verifica che un utente non stia seguendo se stesso.
+* _exists()_ : verifica che tale associazione sia presente o meno nel database.
 
 Le informazioni sul follow tra utenti saranno mantenute nel database in una table apposita, di nome _followers_, che avrà i seguenti attributi (entrambi **primary foreign key**):
 * id_utente

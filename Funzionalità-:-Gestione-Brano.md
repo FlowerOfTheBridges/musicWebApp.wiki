@@ -53,6 +53,7 @@ L'utente deve essere proprietario del brano o di tipo Moderatore.
 L'utente deve essere proprietario del brano o di tipo Moderatore.
 
 ###  **Scenario di successo:**
-1. L'utente chiede al sistema di rimuovere un brano
-2. Il sistema chiede all'utente se vuole confermare la decisione.
-3. L'utente riceve un messaggio di avvenuta conferma dell'operazione.
+1. L'utente chiede al sistema di rimuovere un brano.
+2. Il sistema verifica se la richiesta dell'utente è lecita (è un moderatore o l'autore del brano).
+3. Se la richiesta dell'utente è lecita, invia all'utente una form dove chiede se vuole confermare la decisione.
+3. Se l'utente decide di rimuovere il brano, il sistema riceve la richiesta, ne verifica la validità e rimuove il brano scelto.

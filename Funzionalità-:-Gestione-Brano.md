@@ -5,6 +5,7 @@ La funzionalità **Gestione Brano** definisce il modo in cui i brani sono tratta
 * **Moderator:** tipologia di utente che visualizza, modifica e rimuove la canzone.
 * **Guest, Listener:** tipologia di utente che visualizza la canzone.
 ## Implementazione Caso d'Uso
+![Classi](https://drive.google.com/open?id=1kUCfdT8ZddYkF9yg1Se_pwxlJHeYMtNQ)
 Un brano è caratterizzato dalla Entity ESong, che è contraddistinta dai seguenti attributi:
 * _$name_ : stringa contenente il nome della canzone
 * _$genre_ : stringa contenente il genere musicale della canzone

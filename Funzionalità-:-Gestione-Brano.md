@@ -13,9 +13,10 @@ Un brano è caratterizzato dalla Entity ESong, che è contraddistinta dai seguen
 * _$genre_ : stringa contenente il genere musicale della canzone
 * _$musician_: oggetto _EMusician_ contenente l'artista della canzone. 
 * _$forall_ , _$registered_ , _$supporters_ : attributi booleani che denotano la visibilità della canzone.
-* _$mp3_ : oggetto _EMp3_ contenente informazioni sul brano. La classe _EMp3_ è contraddistinta dai byte contenuti nel file, il suo mime type e la dimensione del brano stesso. 
-Per la persistenza ogni utente è salvato in un'unica table, in cui il tipo è distinto da un attributo type, concettualmente di tipo stringa e implementato come un set che comprende 'listener', 'musician', 'moderator'. I brani invece saranno salvati in una table distinta, in cui l'id dell'utente musicista associato ad essa funge da foreign key.
-La validità dell'associazione (ovvero che l'autore della canzone sia effettivamente un musicista) è gestita a livello applicativo.
+* _$mp3_ : oggetto _EMp3_ contenente informazioni sul brano. La classe _EMp3_ è contraddistinta dai byte contenuti nel file, il suo mime type e la dimensione del brano stesso.
+ 
+Per la persistenza ogni utente è salvato in un'unica table, in cui il tipo è distinto da un attributo **type**, concettualmente di tipo stringa e implementato come un set di valori prestabiliti. I brani invece saranno salvati in una table distinta, in cui l'id dell'utente musicista associato ad essa funge da **foreign key**.
+La validità dell'associazione (ovvero che l'autore della canzone sia effettivamente un musicista) è gestita quindi nel livello applicativo.
 [[images/gestione_brano_db.png]]
 ## Scenario "Carica Brano":
 

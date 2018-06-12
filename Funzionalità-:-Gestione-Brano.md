@@ -6,9 +6,11 @@ La funzionalità **Gestione Brano** definisce il modo in cui i brani sono tratta
 * **Guest, Listener:** tipologia di utente che visualizza la canzone.
 ## Implementazione Caso d'Uso
 Dalla descrizione del paragrafo precedente è possibile individuare le classi che definiscono il problema e la relazione tra di loro.
+
 [[images/gestione_brano.png]]
-Un generico utente, che nel progetto sarà individuato dalla classe EUser, avrà differenti classi che erediteranno i suoi metodi e corrisponderanno ad una singola tipologia di utente. In relazione a questa funzionalità, è sufficiente che tali classi siano presenti solo concettualmente affinchè il sistema possa distinguere l'utente a seconda del tipo di istanza che rappresenta.
-Un brano è caratterizzato dalla Entity ESong, che è contraddistinta dai seguenti attributi:
+
+Un generico utente, che nel progetto sarà individuato dalla classe _EUser_, avrà differenti classi che erediteranno i suoi metodi e corrisponderanno ad una singola tipologia di utente. In relazione a questa funzionalità, è sufficiente che tali classi siano presenti solo concettualmente affinchè il sistema possa distinguere l'utente a seconda del tipo di istanza che rappresenta.
+Un brano è caratterizzato dalla classe _ESong_, che è contraddistinta dai seguenti attributi:
 * _$name_ : stringa contenente il nome della canzone
 * _$genre_ : stringa contenente il genere musicale della canzone
 * _$musician_: oggetto _EMusician_ contenente l'artista della canzone. 
@@ -17,7 +19,9 @@ Un brano è caratterizzato dalla Entity ESong, che è contraddistinta dai seguen
  
 Per la persistenza ogni utente è salvato in un'unica table, in cui il tipo è distinto da un attributo **type**, concettualmente di tipo stringa e implementato come un set di valori prestabiliti. I brani invece saranno salvati in una table distinta, in cui l'id dell'utente musicista associato ad essa funge da **foreign key**.
 La validità dell'associazione (ovvero che l'autore della canzone sia effettivamente un musicista) è gestita quindi nel livello applicativo.
+
 [[images/gestione_brano_db.png]]
+
 ## Scenario "Carica Brano":
 
 ###  **Pre-requisito:**

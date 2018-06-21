@@ -10,7 +10,7 @@ Come per la funzionalità **Seguire Utente**, un profilo utente avrà una lista 
 
 Due classi Entity dedicate, ESupInfo e ESupporter, sono dedicate a tale funzionalità.
 
-_**ESupInfo**_ sarà dedicata a elaborare principalmente le info di un supporto attraverso i seguenti attributi
+_**ESupInfo**_, legata all'entità EMusician, sarà dedicata a elaborare principalmente le info di un supporto attraverso i seguenti attributi
 
 * _$contribute_ :  il contributo da versare.
 * _$period_ :  il periodo in cui la sottoscrizione e' valida e non va rinnovata.

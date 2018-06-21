@@ -32,7 +32,7 @@ Il Controller _CSearch_ si occuperà invece di prelevare i dati inviati dall'ute
 ## Scenario 'Ricerca Avanzata'
 
 ### Scenario di successo:
-1, L'utente richiede di accedere alla ricerca avanzata
+1. L'utente richiede di accedere alla ricerca avanzata
 2. Se l'utente non è un Guest, il sistema gli fornisce la pagina.
 3. L'utente invia il valore da ricercare al sistema, insieme ai parametri di ricerca.
 4. Il sistema verifica che il valore sia valido e richiama il metodo search.

@@ -27,7 +27,7 @@ Le informazioni sul supporto degli utenti saranno mantenute nel database in una 
 * contribute
 
 e che nella classe Foundation avrà solamente metodi per il caricamento, il salvataggio e l'aggiornamento.
-
+Un oggetto ESupInfo verrà associato ad un istanza di EMusician nel momento in cui un utente musicista viene creato per la prima volta.
 _**ESupporter**_ metterà in relazione i due utenti attraverso i seguenti attributi
 
 * _$artist_ :  EMusician che denota il musicista che si sta supportando.

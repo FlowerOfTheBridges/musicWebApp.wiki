@@ -79,6 +79,6 @@ e che nella classe Foundation avrà solamente metodi per il caricamento, il salv
 
 ## Scenario di successo
 1. Il sistema visualizzerà nella pagina profilo dell'utente un link che lo indirizzerà su un'altra pagina contenente la form da compilare. (Al primo accesso la form sarà trovata già settata con parametri iniziali di default) 
-2. L'utente invia la richiesta al sistema, 
-3. Se l'operazione ha avuto successo, il sistema ricaricherà la pagina aggiornata
+2.  Il sistema riceve i dati, verifica che la richiesta dell'utente sia lecita e salva nel database le nuove informazioni relative all'utente.
+3. Se l'operazione ha avuto successo, il sistema ricaricherà la pagina aggiornata.
 

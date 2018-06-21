@@ -69,3 +69,16 @@ e che nella classe Foundation avrà solamente metodi per il caricamento, il salv
 1. Se l'utente supporta il musicista, il sistema includerà nella pagina un bottone che contiene un link per l'operazione di 'UnSupport'.
 2. L'utente invia la richiesta al sistema. Il sistema verifica la correttezza e rimuove l'associazione tra i due utenti nella table supporter.
 3. Se l'operazione ha avuto successo, il sistema cambierà il bottone in "Support" ed rimuoverà l'utente supportato dalla lista dei Supporting presente nella propria pagina profilo.
+
+# Scenario Supporting
+
+## Pre-requisiti:
+
+1. L'utente deve essere di tipo Musicista.
+2. L'utente deve accedere alla propria pagina profilo.
+
+## Scenario di successo
+1. Il sistema visualizzerà nella pagina profilo dell'utente un link che lo indirizzerà su un'altra pagina contenente la form da compilare. (Al primo accesso la form sarà trovata già settata con parametri iniziali di default) 
+2. L'utente invia la richiesta al sistema, 
+3. Se l'operazione ha avuto successo, il sistema ricaricherà la pagina aggiornata
+

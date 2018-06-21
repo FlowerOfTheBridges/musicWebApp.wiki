@@ -4,7 +4,9 @@ La funzionalità **Gestione Brano** definisce il modo in cui i brani sono tratta
 * **Musician:** tipologia di utente che crea, visualizza, modifica e rimuove la canzone.
 * **Moderator:** tipologia di utente che visualizza, modifica e rimuove la canzone.
 * **Guest, Listener:** tipologia di utente che visualizza la canzone.
-## Implementazione Caso d'Uso
+
+## Implementazione
+
 Dalla descrizione del paragrafo precedente è possibile individuare le classi che definiscono il problema e la relazione tra di loro.
 
 [[images/gestione_brano.png]]

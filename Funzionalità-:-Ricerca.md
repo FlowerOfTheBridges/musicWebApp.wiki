@@ -12,7 +12,7 @@ La ricerca disponibile per tutte le tipologie di utente è circoscritta al gener
 
 La ricerca avviene direttamente interrogando il Database e quindi riguarderà il solo strato Foundation. La classe FPersistantManager, che contiene i metodi principali di connessione verso il DBMS, sarà dotata del metodo: 
 
-`search(string $key, string $value, string $string)` 
+`                            search(string $key, string $value, string $string)                                      ` 
 
 dove
 - _$key_: è la table in cui cercare i valori (User o Song)

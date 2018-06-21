@@ -69,3 +69,9 @@ L'utente deve essere proprietario del brano o di tipo Moderatore.
 2. Il sistema verifica se la richiesta dell'utente è lecita (è un moderatore o l'autore del brano).
 3. Se la richiesta dell'utente è lecita, invia all'utente una form dove chiede se vuole confermare la decisione.
 3. Se l'utente decide di rimuovere il brano, il sistema riceve la richiesta, ne verifica la validità e rimuove il brano scelto.
+***
+## Scenario "Scarica brano" : 
+### **Pre-requisito:**
+L'utente deve essere supporter del musicista a cui appartiene il brano.
+### **Esecuzione :**
+L'utente, soddisfatto il prerequisito, potrà scaricare il brano desiderato sul proprio terminale.

@@ -21,18 +21,18 @@ Tale funzionalità incide in particolare:
  
 ## Scenario Segui
 ### Pre-requisito:
-L'utente non deve essere di tipo Guest.
+1. L'utente non deve essere di tipo Guest.
+2. L'utente deve accedere alla pagina del musicista che intende seguire.
 ### Scenario di successo:
-1. L'utente visita per qualche motivo la pagina dell'utente che vorrà seguire.
-2. Se effettivamente l'utente non è seguito, il sistema includerà nella pagina un bottone che contiene un link per l'operazione di 'Follow'.
-3. L'utente invia la richiesta al sistema. Il sistema costruisce un oggetto EFollower, ne verifica la correttezza e salva l'associazione tra i due utenti nella table followers.
-4. Se l'operazione ha avuto successo, l'utente verrà reindirizzato alla stessa pagina.
+1. Se effettivamente l'utente non è seguito, il sistema includerà nella pagina un bottone che contiene un link per l'operazione di 'Follow'.
+2. L'utente invia la richiesta al sistema. Il sistema costruisce un oggetto EFollower, ne verifica la correttezza e salva l'associazione tra i due utenti nella table followers.
+3. Se l'operazione ha avuto successo, l'utente verrà reindirizzato alla stessa pagina.
 
 ## Scenario Smetti-Di-Seguire
 ### Pre-requisito:
-L'utente non deve essere di tipo Guest.
+1. L'utente non deve essere di tipo Guest.
+2. L'utente deve accedere alla pagina del musicista che intende smettere di seguire.
 ### Scenario di successo:
-1. L'utente visita per qualche motivo la pagina dell'utente che non vuole più seguire.
-2. Se effettivamente l'utente è seguito, il sistema includerà nella pagina un bottone che contiene un link per l'operazione di 'unFollow'.
-3. L'utente invia la richiesta al sistema. Il sistema costruisce un oggetto EFollower, verifica che l'esistenza dell'associazione tra i due utenti sia effettivamente presente e la rimuove dal database.
-4. Se l'operazione ha avuto successo, l'utente verrà reindirizzato alla stessa pagina.
+1. Se effettivamente l'utente è seguito, il sistema includerà nella pagina un bottone che contiene un link per l'operazione di 'unFollow'.
+2. L'utente invia la richiesta al sistema. Il sistema costruisce un oggetto EFollower, verifica che l'esistenza dell'associazione tra i due utenti sia effettivamente presente e la rimuove dal database.
+3. Se l'operazione ha avuto successo, l'utente verrà reindirizzato alla stessa pagina.

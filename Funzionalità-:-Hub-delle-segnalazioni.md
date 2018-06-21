@@ -38,3 +38,12 @@ Ora quella segnalazione sarà presente sulla tabella delle segnalazioni eccettat
 5. Ad analisi completata il moderatore può:
 * [_in caso di effettiva risoluzione del problema_] tornare sulla pagina del report e segnarlo come completato. Questo rimuoverà quindi il report dall'hub.
 * [_in caso di mancata risoluzione del problema_] tornare sulla pagina del report e declinare la richiesta. Questo riporterà il report nell'Hub generale delle segnalazioni in modo che un altro moderatore possa accettarlo.
+***
+## Scenario : Segnala utente o brano
+### Pre-requisito
+Per eseguire un report si deve essere Loggati come Ascoltatore o Musicista.
+### Procedura :
+1. Trovare nell'applicazione contenuto sgradevole o non in linea con le politiche dell'applicazione.
+2. Cliccare sull'apposito link per aprire la schermata di segnalazione.
+3. Inserire un titolo chiaro ed una descrizione esaustiva.
+4. Inviare la segnalazione. Ora il report si troverà nell'HUB delle segnalazioni e potrà essere analizzato dai moderatori

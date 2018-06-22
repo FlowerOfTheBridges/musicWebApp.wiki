@@ -1,4 +1,4 @@
--# **GESTIONE BRANO**
+# **GESTIONE BRANO**
 -La funzionalità **Gestione Brano** definisce il modo in cui i brani sono trattati all'interno dell'applicazione. Tali brani sono caricati da un musicista, e possono essere modificati/rimossi solamente da lui (o da un moderatore, nel caso in cui contengano contenuti inappropriati). È così possibile individuare le seguenti entità:
 **Canzone:** composta da nome, genere musicale e file audio. Contiene informazioni sulla visibilità, ovvero le categorie di utente che possono accedervi e visualizzarne il contenuto. Si può scegliere, infatti, se far visualizzare le canzoni a tutte le tipologie o solo ad alcune.
 **Musician:** tipologia di utente che crea, visualizza, modifica e rimuove la canzone.

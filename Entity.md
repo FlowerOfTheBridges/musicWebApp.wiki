@@ -18,5 +18,5 @@ Le classi create per la realizzazione dell'applicazione sono
 - EImg : gestisce l'immagine dell'utente.
 - EFollower : fornisce un modello per il caso d'uso 'Segui Utente'. Un'istanza di tale classe mette in relazione un utente con un ulteriore utente, che ha deciso di seguirlo.
 - EReport :  La classe EReport implementa le segnalazioni effettuate dall'utente. Come tale, avrà  un identificativo dell'utente che ha effettuato la segnalazione, l'id e il tipo dell'oggetto segnalato. Metodi specifici permetteranno, a partire da questi due ultimi attributi, di ricostruire l'oggetto Entity associato. Un ulteriore identificativo simboleggia il moderatore che in caso si e' fatto carico della segnalazione.
-
+[[images/Diagramma UML]]
 Ogni Entity, oltre ai metodi getter e setter, possiede dei metodi per attuare un primo controllo sull'integrità dei dati, ovvero verifica che i dati degli attributi siano inerenti e corretti. Inoltre, nel caso di Entity con più oggetti associati (ad esempio un musicista può detenere più canzoni) sono presenti dei metodi che ritornano tali oggetti. Infine  Entity che hanno come attributi altre Entity presentano metodi per il salvataggio e il recupero dal database di quest'ultime.

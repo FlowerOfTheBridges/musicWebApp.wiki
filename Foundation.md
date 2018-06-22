@@ -42,6 +42,10 @@ La funzione dal nome della classe Entity ricava il nome della corrispettiva clas
 * _createObjectFromRow_ : da una tupla del DB costruisce un oggetto Entity.
 * funzioni per l'esistenza in base a particolari specifiche e caricamento di collezioni di oggetti in base a particolari parametri. Ritornano una stringa SQL.
 
+# RELAZIONE TRA LE VARIE ENTITA'
+
+[[images/Diagramma_ER.JPG]]
+
 # **PRECISAZIONE SUI PARAMETRI $className E $target**
 I parametri _$className_ e _$target_ non sono casuali e sono scelti in base ai seguenti criteri:
 * _$className_ : è il nome della classe della Entity di cui utilizzare l'analoga classe Foundation. Tale stringa è ottenuta attraverso l'espressione `EClass::class`.

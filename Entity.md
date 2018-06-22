@@ -1,4 +1,4 @@
-#**STRUTTURA LIVELLO ENTITY**
+# **STRUTTURA LIVELLO ENTITY**
 
 Lo strato entity dell'applicazione fornisce una modellazione delle risorse per i livelli View e Controller.
 Inoltre fornisce un collegamento verso il database per salvare i dati dell'utente, poichè grazie alla classe Entity nominata  'EObject' si instaura una relazione tra gli identificativi del database e gli identificativi dell'URL presenti nello strato View.

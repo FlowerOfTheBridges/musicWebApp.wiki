@@ -1,0 +1,5 @@
+Nell'applicazione è presenta la figura del moderatore, che può regolare i contenuti dell'applicazione. Tale tipologia di utente deve essere però regolata e gestita attraverso un'interfaccia distinta, accessibile solo dall'amministrazione del DBMS in cui risiede il database.
+E' stata quindi implementata un'interfaccia che replica le funzionalità di registrazione previste nella funzionalità **Gestione Utente**; ma con in più la possibilità di scegliere come tipologia dell'utente quella del Moderatore.
+Tale interfaccia è accessibile attraverso una form che prevede l'immissione dei dati di accesso al dbms: se tali dati sono corretti, una sessione particolare verrà instaurata tra client e server.
+## Motivazioni
+La scelta di non implementare l'amministratore del database a livello logico (quindi Entity) è dovuta al fatto che esso non è un utente attivo della sessione. Il suo unico ruolo è quello di creare utenti (principalmente moderatori) attraverso un meccanismo che consenta lo stesso controllo dei dati offerto agli altri utenti dell'applicazione.
